@@ -98,7 +98,7 @@ The interactive dashboard provides insights into sales trends, customer retentio
 
 ## Dashboard Preview
 
-![Shopify Sales Dashboard](Shopify_Sales_Dashboard_Image.png)
+![Shopify Sales Dashboard](Images/Shopify_Sales_Dashboard_Image.png)
 
 ## Project Files
 
