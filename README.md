@@ -48,10 +48,6 @@ The interactive dashboard provides insights into sales trends, customer retentio
 
 ## Dashboard Preview
 
-![Shopify Sales Dashboard](# Shopify Sales & Customer Funnel Analysis
-
-## Dashboard Preview
-
 ![Shopify Sales Dashboard](Shopify_Sales_Dashboard_Image.webp)
 
 ## Project Files
