@@ -98,13 +98,13 @@ The interactive dashboard provides insights into sales trends, customer retentio
 
 ## Dashboard Preview
 
-![Shopify Sales Dashboard](Images/Shopify_Dashboard.png)
+![Shopify Sales Dashboard](Shopify_Sales_Dashboard_Image.png)
 
 ## Project Files
 
 - `Dashboard/` – Power BI dashboard file.
 - `Images/` – Dashboard screenshots.
-- `Documentation/` – Project documentation.
+
 
 ## Note
 
@@ -118,7 +118,6 @@ This dashboard provides an interactive overview of Shopify sales and customer be
 
 - `Dashboard/` – Power BI dashboard file.
 - `Images/` – Dashboard screenshots.
-- `Documentation/` – Project documentation.
 
 ## Note
 
